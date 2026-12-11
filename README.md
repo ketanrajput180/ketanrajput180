@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ketanrajput180/ketanrajput180/main/assets/banner.svg" width="100%" alt="Ketan Rajput - Full Stack Developer" />
-
 <a href="https://github.com/ketanrajput180">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+production-ready+business+applications;React+%7C+TypeScript+%7C+Node.js+%7C+Firebase+%7C+MongoDB;Turning+complex+requirements+into+clean+software;Open+to+freelance+and+full+stack+opportunities" alt="Typing animation" />
 </a>
