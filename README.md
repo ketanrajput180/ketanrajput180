@@ -20,25 +20,6 @@
 <img src="https://raw.githubusercontent.com/ketanrajput180/ketanrajput180/main/hero.svg" width="100%" alt="Ketan Rajput developer profile: code and live preview" />
 </div>
 
-<details>
-<summary>View as plain code</summary>
-
-~~~javascript
-const ketan = {
-  role: "Full Stack Developer",
-  company: "Atom Aviation",
-  experience: "1+ year",
-  location: "Delhi, India",
-  stack: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Firebase"],
-  focus: ["Business automation", "Scalable systems", "Clean architecture"],
-  exploring: ["System design", "Advanced backend", "AI integration"],
-  availability: "Freelance projects, collaborations and full stack roles",
-  philosophy: "Ship software that solves real problems.",
-};
-~~~
-
-</details>
-
 I build production-ready business applications that automate quotations, inventory, CRM and reporting. My work centers on secure authentication, optimized data access and interfaces that make complex processes simple to use.
 
 ## How I Build
