@@ -14,9 +14,14 @@
 
 </div>
 
-<br/>
-
 ## Developer Profile
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ketanrajput180/ketanrajput180/main/hero.svg" width="100%" alt="Ketan Rajput developer profile: code and live preview" />
+</div>
+
+<details>
+<summary>View as plain code</summary>
 
 ~~~javascript
 const ketan = {
@@ -32,9 +37,9 @@ const ketan = {
 };
 ~~~
 
-I build production-ready business applications that automate quotations, inventory, CRM and reporting. My work centers on secure authentication, optimized data access and interfaces that make complex processes simple to use.
+</details>
 
-<br/>
+I build production-ready business applications that automate quotations, inventory, CRM and reporting. My work centers on secure authentication, optimized data access and interfaces that make complex processes simple to use.
 
 ## How I Build
 
